@@ -1,0 +1,37 @@
+{
+  "name": "zsb-math-pwa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "数径 · 专升本数学个性化辅导 PWA（Cloudflare Workers + D1）",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:init": "wrangler d1 execute zsb-math-db --remote --file=./schema.sql && wrangler d1 execute zsb-math-db --remote --file=./seed.sql",
+    "db:init:local": "wrangler d1 execute zsb-math-db --local --file=./schema.sql && wrangler d1 execute zsb-math-db --local --file=./seed.sql",
+    "db:seed": "wrangler d1 execute zsb-math-db --remote --file=./seed.sql",
+    "db:seed:local": "wrangler d1 execute zsb-math-db --local --file=./seed.sql",
+    "vendor": "node scripts/sync-vendor.mjs",
+    "seed:build": "node scripts/generate-seed.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check:imports": "node scripts/check-imports.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "test:e2e": "node scripts/e2e-check.mjs",
+    "mock:llm": "node scripts/mock-llm-server.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "5.12.1",
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "chart.js": "4.6.3",
+    "dompurify": "3.5.1",
+    "katex": "0.19.1",
+    "marked": "18.4.2",
+    "playwright-core": "1.66.0",
+    "wrangler": "4.174.0"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}

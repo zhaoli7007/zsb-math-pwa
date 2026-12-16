@@ -1,0 +1,14 @@
+name = "zsb-math-pwa"
+main = "worker/index.js"
+compatibility_date = "2026-12-16"
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "zsb-math-db"
+database_id = "0b90d006-a373-4446-8aeb-b26cdb0c88c2"

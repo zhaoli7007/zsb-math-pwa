@@ -1,0 +1,39 @@
+{
+  "questions": [
+    {
+      "type": "choice",
+      "knowledge_point": "函数、极限与连续",
+      "difficulty": "easy",
+      "stem_latex": "当 $x \\to 0$ 时，极限 $\\lim_{x\\to 0}\\frac{\\sin 3x}{x}$ 的值为（　）。",
+      "options": [
+        {
+          "label": "A",
+          "text": "$0$"
+        },
+        {
+          "label": "B",
+          "text": "$1$"
+        },
+        {
+          "label": "C",
+          "text": "$3$"
+        },
+        {
+          "label": "D",
+          "text": "不存在"
+        }
+      ],
+      "answer_latex": "C",
+      "analysis_latex": "当 $x\\to0$ 时，$\\sin 3x\\sim 3x$，所以 $\\lim_{x\\to0}\\frac{\\sin 3x}{x}=3$。"
+    },
+    {
+      "type": "blank",
+      "knowledge_point": "一元函数微分学",
+      "difficulty": "medium",
+      "stem_latex": "设 $y=x^{2}e^{x}$，则 $y'(1)=\\underline{\\hspace{2em}}$。",
+      "options": [],
+      "answer_latex": "3e",
+      "analysis_latex": "$y'=e^{x}(x^{2}+2x)$，代入 $x=1$ 得 $y'(1)=3e$。"
+    }
+  ]
+}
